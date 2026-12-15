@@ -1,0 +1,12 @@
+jupyter
+ipykernel
+python-dotenv
+ollama
+streamlit
+pypdf
+langchain
+langchain-community
+langchain-text-splitters
+langchain-ollama
+langchain-chroma
+chromadb

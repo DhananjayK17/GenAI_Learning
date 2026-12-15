@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# ChromaDB databases
+data/chroma_db/
+data/chroma_db_rag/
+data/chroma_db_app/
+
+# Uploaded insurance documents
+data/insurance_policies/*.pdf
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# VS Code settings
+.vscode/
